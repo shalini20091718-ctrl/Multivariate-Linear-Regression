@@ -6,22 +6,26 @@ To write a python program to implement multivariate linear regression and predic
 2.	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
 ### Step1
-<br>
-import pandas as pd
 
+import pandas as pd
+<br>
 ### Step2
-<br>
+
 Read the csv file.
+<br>
 ### Step3
-<br>
+
 Get the value of X and Y variable
-### Step4
 <br>
+### Step4
+
 Create the linear regression model and fit.
+<br>
 ### Step5
 
-<br>
+
 Predict the CO2 emission of a car where the weight is 2300kg,and the volume is 1300cm cube.
+<br>
 ## Program:
 ```import matplotlib.pyplot as plt
 import numpy as np
@@ -83,7 +87,7 @@ plt.show()
 
 
 
-```
+
 ## Output:
 
 <img width="1212" height="762" alt="image" src="https://github.com/user-attachments/assets/b6f01d32-f963-42fd-853d-a2f38b58c76a" />
